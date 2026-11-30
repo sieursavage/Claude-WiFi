@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 1000" width="360" height="1000">
+<title>Swarm forearm</title><defs>
+<symbol id="bee" viewBox="-130 -130 260 260" overflow="visible">
+ <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <g id="half">
+   <!-- legs -->
+   <path d="M9,-44 L24,-60 L21,-84 M21,-84 l7,-5 M21,-84 l-2,-7" stroke-width="3.6"/>
+   <path d="M18,-28 L50,-10 L56,16 M56,16 l7,3 M56,16 l-1,8" stroke-width="3.6"/>
+   <path d="M14,-14 L40,20 L42,54 M42,54 l7,4 M42,54 l-3,8" stroke-width="3.6"/>
+   <!-- lower wing (behind) -->
+   <path d="M14,-26 C44,-46 86,-58 100,-44 C112,-30 82,-16 16,-18 Z" fill="#f6f1e7" stroke-width="3"/>
+   <path d="M20,-24 C50,-34 78,-42 96,-40 M52,-36 L60,-24" stroke-width="1.3"/>
+   <!-- upper wing -->
+   <path d="M10,-34 C28,-72 60,-110 86,-110 C106,-110 102,-84 86,-66 C66,-46 38,-34 14,-26 Z" fill="#f6f1e7" stroke-width="3"/>
+   <path d="M16,-32 C38,-62 62,-90 86,-102 M34,-44 C52,-58 72,-76 90,-90 M44,-68 L54,-56 M66,-88 L74,-76" stroke-width="1.4"/>
+   <!-- antenna -->
+   <path d="M5,-63 L10,-78 L24,-90" stroke-width="2.8"/>
+   <circle cx="25" cy="-91" r="2.8" fill="#141414"/>
+  </g>
+  <use href="#half" transform="scale(-1,1)"/>
+  <!-- abdomen -->
+  <path d="M0,-10 C30,-10 36,24 31,54 C26,82 12,98 0,106 C-12,98 -26,82 -31,54 C-36,24 -30,-10 0,-10 Z" fill="#141414" stroke-width="2"/>
+  <g stroke="#f6f1e7" stroke-width="3.4">
+   <path d="M-32,10 Q0,20 32,10"/><path d="M-33,32 Q0,42 33,32"/>
+   <path d="M-30,54 Q0,64 30,54"/><path d="M-23,75 Q0,84 23,75"/><path d="M-12,92 Q0,98 12,92"/>
+  </g>
+  <!-- thorax + head -->
+  <ellipse cx="0" cy="-30" rx="20" ry="18" fill="#141414"/>
+  <path d="M-14,-40 Q0,-48 14,-40 M-16,-24 Q0,-16 16,-24" stroke="#f6f1e7" stroke-width="1.3"/>
+  <ellipse cx="0" cy="-56" rx="14" ry="11" fill="#141414"/>
+  <path d="M-10,-62 Q-15,-56 -10,-49 M10,-62 Q15,-56 10,-49" stroke="#f6f1e7" stroke-width="1.5"/>
+ </g>
+</symbol></defs>
+<rect width="360" height="1000" fill="#f6f1e7"/>
+<use href="#bee" x="29.400000000000006" y="29.400000000000006" width="161.2" height="161.2" transform="rotate(-12 110 110)"/><use href="#bee" x="148.6" y="128.6" width="202.8" height="202.8" transform="rotate(8 250 230)"/><use href="#bee" x="29.400000000000006" y="299.4" width="161.2" height="161.2" transform="rotate(-6 110 380)"/><use href="#bee" x="148.6" y="418.6" width="202.8" height="202.8" transform="rotate(12 250 520)"/><use href="#bee" x="49.400000000000006" y="579.4" width="161.2" height="161.2" transform="rotate(-10 130 660)"/><use href="#bee" x="175.0" y="735.0" width="130.0" height="130.0" transform="rotate(6 240 800)"/><use href="#bee" x="100.6" y="870.6" width="98.8" height="98.8" transform="rotate(-4 150 920)"/><path d="M110,150 C60,250 300,280 250,330 M250,270 C330,330 80,330 110,420 M110,420 C40,480 300,460 250,560 M250,560 C320,640 80,600 130,700 M130,700 C70,760 300,740 240,830 M240,830 C200,880 120,860 150,940" stroke="#141414" stroke-width="1.6" stroke-dasharray="2 9" fill="none" stroke-linecap="round" opacity=".8"/>
+</svg>

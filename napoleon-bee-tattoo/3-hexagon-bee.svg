@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 500 520" width="500" height="520">
+<title>Hexagon bee</title><defs>
+<symbol id="bee" viewBox="-130 -130 260 260" overflow="visible">
+ <g stroke="#141414" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <g id="half">
+   <!-- legs -->
+   <path d="M9,-44 L24,-60 L21,-84 M21,-84 l7,-5 M21,-84 l-2,-7" stroke-width="3.6"/>
+   <path d="M18,-28 L50,-10 L56,16 M56,16 l7,3 M56,16 l-1,8" stroke-width="3.6"/>
+   <path d="M14,-14 L40,20 L42,54 M42,54 l7,4 M42,54 l-3,8" stroke-width="3.6"/>
+   <!-- lower wing (behind) -->
+   <path d="M14,-26 C44,-46 86,-58 100,-44 C112,-30 82,-16 16,-18 Z" fill="#f6f1e7" stroke-width="3"/>
+   <path d="M20,-24 C50,-34 78,-42 96,-40 M52,-36 L60,-24" stroke-width="1.3"/>
+   <!-- upper wing -->
+   <path d="M10,-34 C28,-72 60,-110 86,-110 C106,-110 102,-84 86,-66 C66,-46 38,-34 14,-26 Z" fill="#f6f1e7" stroke-width="3"/>
+   <path d="M16,-32 C38,-62 62,-90 86,-102 M34,-44 C52,-58 72,-76 90,-90 M44,-68 L54,-56 M66,-88 L74,-76" stroke-width="1.4"/>
+   <!-- antenna -->
+   <path d="M5,-63 L10,-78 L24,-90" stroke-width="2.8"/>
+   <circle cx="25" cy="-91" r="2.8" fill="#141414"/>
+  </g>
+  <use href="#half" transform="scale(-1,1)"/>
+  <!-- abdomen -->
+  <path d="M0,-10 C30,-10 36,24 31,54 C26,82 12,98 0,106 C-12,98 -26,82 -31,54 C-36,24 -30,-10 0,-10 Z" fill="#141414" stroke-width="2"/>
+  <g stroke="#f6f1e7" stroke-width="3.4">
+   <path d="M-32,10 Q0,20 32,10"/><path d="M-33,32 Q0,42 33,32"/>
+   <path d="M-30,54 Q0,64 30,54"/><path d="M-23,75 Q0,84 23,75"/><path d="M-12,92 Q0,98 12,92"/>
+  </g>
+  <!-- thorax + head -->
+  <ellipse cx="0" cy="-30" rx="20" ry="18" fill="#141414"/>
+  <path d="M-14,-40 Q0,-48 14,-40 M-16,-24 Q0,-16 16,-24" stroke="#f6f1e7" stroke-width="1.3"/>
+  <ellipse cx="0" cy="-56" rx="14" ry="11" fill="#141414"/>
+  <path d="M-10,-62 Q-15,-56 -10,-49 M10,-62 Q15,-56 10,-49" stroke="#f6f1e7" stroke-width="1.5"/>
+ </g>
+</symbol></defs>
+<rect width="500" height="520" fill="#f6f1e7"/>
+<polygon points="250.0,70.0 414.5,165.0 414.5,355.0 250.0,450.0 85.5,355.0 85.5,165.0" fill="none" stroke="#141414" stroke-width="4"/><polygon points="250.0,88.0 399.0,174.0 399.0,346.0 250.0,432.0 101.0,346.0 101.0,174.0" fill="none" stroke="#141414" stroke-width="1.5"/><circle cx="405.0" cy="260.0" r="2.6" fill="#141414"/><circle cx="402.6" cy="286.9" r="2.6" fill="#141414"/><circle cx="395.7" cy="313.0" r="2.6" fill="#141414"/><circle cx="384.2" cy="337.5" r="2.6" fill="#141414"/><circle cx="368.7" cy="359.6" r="2.6" fill="#141414"/><circle cx="349.6" cy="378.7" r="2.6" fill="#141414"/><circle cx="327.5" cy="394.2" r="2.6" fill="#141414"/><circle cx="303.0" cy="405.7" r="2.6" fill="#141414"/><circle cx="276.9" cy="412.6" r="2.6" fill="#141414"/><circle cx="250.0" cy="415.0" r="2.6" fill="#141414"/><circle cx="223.1" cy="412.6" r="2.6" fill="#141414"/><circle cx="197.0" cy="405.7" r="2.6" fill="#141414"/><circle cx="172.5" cy="394.2" r="2.6" fill="#141414"/><circle cx="150.4" cy="378.7" r="2.6" fill="#141414"/><circle cx="131.3" cy="359.6" r="2.6" fill="#141414"/><circle cx="115.8" cy="337.5" r="2.6" fill="#141414"/><circle cx="104.3" cy="313.0" r="2.6" fill="#141414"/><circle cx="97.4" cy="286.9" r="2.6" fill="#141414"/><circle cx="95.0" cy="260.0" r="2.6" fill="#141414"/><circle cx="97.4" cy="233.1" r="2.6" fill="#141414"/><circle cx="402.6" cy="233.1" r="2.6" fill="#141414"/><rect x="60" y="150" width="380" height="70" fill="#f6f1e7" opacity="0"/><use href="#bee" x="61.5" y="61.5" width="377.0" height="377.0" transform="rotate(0 250 250)"/>
+</svg>
